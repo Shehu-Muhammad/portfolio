@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* --------------------------------
+   Global Base Behavior Only
+---------------------------------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Improve keyboard accessibility */
+:focus-visible {
+  outline: 2px solid black;
+  outline-offset: 2px;
+}
+
+/* Better text rendering */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
